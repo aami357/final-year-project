@@ -1,0 +1,74 @@
+[2026-02-17 08:34:02] === Upload Request Started ===
+[2026-02-17 08:34:02] POST Data: {"student":"12345a","category":"1"}
+[2026-02-17 08:34:02] FILE Data: {"file":{"name":"mooc.pdf","type":"application\/pdf","tmp_name":"C:\\xampp\\tmp\\php3DC5.tmp","error":0,"size":208425}}
+[2026-02-17 08:34:02] Processing upload for student: 12345a, category: 1
+[2026-02-17 08:34:02] Found project ID: 15
+[2026-02-17 08:34:02] Upload directory: uploads/12345a/1/
+[2026-02-17 08:34:02] File: Name=mooc.pdf, Size=208425 bytes, Tmp=C:\xampp\tmp\php3DC5.tmp
+[2026-02-17 08:34:02] Temp file verified: C:\xampp\tmp\php3DC5.tmp exists
+[2026-02-17 08:34:02] Created directory: uploads/12345a/1/
+[2026-02-17 08:34:02] Generated filename: 2b41cb058f.pdf, Full path: uploads/12345a/1/2b41cb058f.pdf
+[2026-02-17 08:34:02] Project ID: 15
+[2026-02-17 08:34:02] Moving file from C:\xampp\tmp\php3DC5.tmp to uploads/12345a/1/2b41cb058f.pdf
+[2026-02-17 08:34:02] File moved successfully
+[2026-02-17 08:34:02] ERROR: Failed to save to database
+[2026-02-17 08:37:05] === NEW UPLOAD REQUEST ===
+[2026-02-17 08:37:05] POST: {"student":"12345a","category":"6"}
+[2026-02-17 08:37:05] FILES: file
+[2026-02-17 08:37:06] Processing: student=12345a, category=6
+[2026-02-17 08:37:06] Found project ID: 15
+[2026-02-17 08:37:06] File: mooc.pdf, Size: 208425, Tmp: C:\xampp\tmp\phpBCA.tmp
+[2026-02-17 08:37:06] Created directory: uploads/12345a/6/
+[2026-02-17 08:37:06] Moving file to: uploads/12345a/6/31ea392ca4.pdf
+[2026-02-17 08:37:06] File moved successfully
+[2026-02-17 08:37:06] ERROR: Database insert failed
+[2026-02-17 08:37:17] === NEW UPLOAD REQUEST ===
+[2026-02-17 08:37:17] POST: []
+[2026-02-17 08:37:17] FILES: 
+[2026-02-17 08:37:17] ERROR: Missing required fields
+[2026-02-17 08:37:57] === NEW UPLOAD REQUEST ===
+[2026-02-17 08:37:57] POST: {"student":"12345a","category":"3"}
+[2026-02-17 08:37:57] FILES: file
+[2026-02-17 08:37:57] Processing: student=12345a, category=3
+[2026-02-17 08:37:57] Found project ID: 15
+[2026-02-17 08:37:57] File: mooc.pdf, Size: 208425, Tmp: C:\xampp\tmp\phpD3A0.tmp
+[2026-02-17 08:37:57] Created directory: uploads/12345a/3/
+[2026-02-17 08:37:57] Moving file to: uploads/12345a/3/525b4821b9.pdf
+[2026-02-17 08:37:57] File moved successfully
+[2026-02-17 08:37:57] ERROR: Database insert failed
+[2026-02-17 08:38:18] === NEW UPLOAD REQUEST ===
+[2026-02-17 08:38:18] POST: {"student":"12345a","category":"3"}
+[2026-02-17 08:38:18] FILES: file
+[2026-02-17 08:38:18] Processing: student=12345a, category=3
+[2026-02-17 08:38:18] Found project ID: 15
+[2026-02-17 08:38:18] File: mooc.pdf, Size: 208425, Tmp: C:\xampp\tmp\php280A.tmp
+[2026-02-17 08:38:18] Moving file to: uploads/12345a/3/56074af5c0.pdf
+[2026-02-17 08:38:18] File moved successfully
+[2026-02-17 08:38:18] ERROR: Database insert failed
+[2026-02-17 08:44:32] === NEW UPLOAD REQUEST ===
+[2026-02-17 08:44:32] POST: {"student":"12345a","category":"7"}
+[2026-02-17 08:44:32] FILES: file
+[2026-02-17 08:44:32] Processing: student=12345a, category=7
+[2026-02-17 08:44:32] Found project ID: 15
+[2026-02-17 08:44:32] File: mooc.pdf, Size: 208425, Tmp: C:\xampp\tmp\phpDC7E.tmp
+[2026-02-17 08:44:32] Moving file to: uploads/12345a/7/5db4ca1e6c.pdf
+[2026-02-17 08:44:32] File moved successfully
+[2026-02-17 08:44:32] ERROR: Database insert failed
+[2026-02-17 08:53:05] === NEW UPLOAD REQUEST ===
+[2026-02-17 08:53:05] POST: {"student":"12345a","category":"1"}
+[2026-02-17 08:53:05] FILES: file
+[2026-02-17 08:53:05] Processing: student=12345a, category=1
+[2026-02-17 08:53:05] Found project ID: 15
+[2026-02-17 08:53:05] File: mooc.pdf, Size: 208425, Tmp: C:\xampp\tmp\phpAE06.tmp
+[2026-02-17 08:53:05] Moving file to: uploads/12345a/1/85de77245b.pdf
+[2026-02-17 08:53:05] File moved successfully
+[2026-02-17 08:53:05] ERROR: Database insert failed
+[2026-02-17 08:59:32] === NEW UPLOAD REQUEST ===
+[2026-02-17 08:59:32] POST: {"student":"12345a","category":"7"}
+[2026-02-17 08:59:32] FILES: file
+[2026-02-17 08:59:32] Processing: student=12345a, category=7
+[2026-02-17 08:59:32] Found project ID: 15
+[2026-02-17 08:59:32] File: mooc.pdf, Size: 208425, Tmp: C:\xampp\tmp\php9978.tmp
+[2026-02-17 08:59:32] Moving file to: uploads/12345a/7/509e013a60.pdf
+[2026-02-17 08:59:32] File moved successfully
+[2026-02-17 08:59:32] SUCCESS: File uploaded - 509e013a60.pdf
